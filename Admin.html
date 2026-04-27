@@ -1,0 +1,159 @@
+<header>
+    <h1>Área de Administração</h1>
+</header>
+
+<nav>
+    <a href="index.html">Início</a>
+    <a href="login.html">Login</a>
+    <a href="temas.html">Temas</a>
+    <a href="usuarios.html">Usuários</a>
+</nav>
+
+<div class="container">
+    <h2>Login</h2>
+
+    <form>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="senha">Senha:</label><br>
+        <input type="password" id="senha" name="senha" required><br><br>
+
+        <button type="submit">Entrar</button>
+    </form>
+</div>
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Temas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Cadastro / Edição de Tema</h2>
+
+    <form>
+        <!-- ID oculto para edição -->
+        <input type="hidden" name="id">
+
+        <label for="nome">Nome do Tema:</label><br>
+        <input type="text" id="nome" name="nome" required><br><br>
+
+        <label for="descricao">Descrição:</label><br>
+        <textarea id="descricao" name="descricao" rows="4"></textarea><br><br>
+
+        <button type="submit">Salvar</button>
+        <button type="reset">Limpar</button>
+    </form>
+</div>
+
+<h2>Lista de Temas</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nome</th>
+            <th>Descrição</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Front-end</td>
+            <td>Desenvolvimento de interfaces</td>
+            <td>
+                <button onclick="editarTema(1)">Editar</button>
+                <button onclick="apagarTema(1)">Apagar</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Back-end</td>
+            <td>Lógica e banco de dados</td>
+            <td>
+                <button onclick="editarTema(2)">Editar</button>
+                <button onclick="apagarTema(2)">Apagar</button>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Usuários</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Cadastro / Edição de Usuário</h2>
+
+    <form>
+        <!-- ID oculto para edição -->
+        <input type="hidden" name="id">
+
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="senha">Senha:</label><br>
+        <input type="password" id="senha" name="senha" required><br><br>
+
+        <label for="perfil">Perfil:</label><br>
+        <select id="perfil" name="perfil">
+            <option value="admin">Administrador</option>
+            <option value="editor">Editor</option>
+        </select><br><br>
+
+        <button type="submit">Salvar</button>
+        <button type="reset">Limpar</button>
+    </form>
+</div>
+
+
+<h2>Lista de Usuários</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nome</th>
+            <th>Email</th>
+            <th>Perfil</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Maria Letícia</td>
+            <td>maria@email.com</td>
+            <td>Administrador</td>
+            <td>
+                <button onclick="editarUsuario(1)">Editar</button>
+                <button onclick="apagarUsuario(1)">Apagar</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>João Silva</td>
+            <td>joao@email.com</td>
+            <td>Editor</td>
+            <td>
+                <button onclick="editarUsuario(2)">Editar</button>
+                <button onclick="apagarUsuario(2)">Apagar</button>
+            </td>
+        </tr>
+    </tbody>
+</table>
